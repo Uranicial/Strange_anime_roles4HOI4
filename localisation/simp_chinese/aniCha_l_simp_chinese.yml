@@ -18,7 +18,7 @@ aniCHa_ShimadaArisu_name:0 "岛田爱里寿"
 aniCHa_ShimadaArisu_desc:0 "作为战车道岛田流继承者，她以国中跳级至大学的天才少女身份担任大学选拔队队长。她有着极高的战术素养和领导能力，能够在战场上迅速做出决策并带领队伍取得胜利。"
 #将领技能文本
 grey_wind:0 "灰蛊风暴"
-grey_wind_desc:0 "伟大的灰蛊风暴，传说中它能席卷一切阻挡它的事物。"
+grey_wind_desc:0 "灰蛊风暴，由纳米机器人构成的灰色风暴。"
 god_of_military:0 "军神"
 god_of_military_desc:0 "将队伍配置到对的地方让其自由发挥正是美穗的强项，美穗的行为诠释了史实德军的「基层领导精神」鼓励基层士官兵都能有独立思考的弹性与能力。"
 god_of_war:0 "战神"
@@ -26,6 +26,10 @@ god_of_war_desc:0 "岛田流重视策略，预测对方的行动，诱导至有�
 #顾问文本
 aniCha_Hachiroku_name:0 "八六"
 aniCha_Hachiroku_desc:0 "公元1914年3月8日——在8620型首车竣工前一个月左右，我出厂了"
+aniiCha_Vyacheslav_Bulannikov_name:0 "维亚切斯拉夫·巴兰尼科夫"
+aniiCha_Vyacheslav_Bulannikov_desc:0 "没人觉得bvvd很萌吗？"
 #顾问特质文本
 the_empire_railway_company:0 "帝国铁路公司"
 the_empire_railway_company_desc:0 "帝国铁路公司，负责建设和维护帝国的铁路网络。"
+balance_tsar:0 "平衡沙皇"
+balance_tsar_desc:0 "我平衡了你的平衡，现在你的国家就是一个大型测试服。"

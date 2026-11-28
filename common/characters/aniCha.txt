@@ -7,8 +7,8 @@ characters = {
         name = "aniCha_grey_name"
         portraits = {
             army = {   
-                large = GFX_aniCha_grey
-                small = GFX_aniCha_grey_small
+                large = GFX_aniCha_grey_mid
+                small = GFX_aniCha_grey_min
             }
         }
 
@@ -34,8 +34,8 @@ characters = {
         name = "aniCha_NishizumiMiho_name"
         portraits = {
             army = {   
-                large = GFX_aniCha_NishizumiMiho
-                small = GFX_aniCha_NishizumiMiho_small
+                large = GFX_aniCha_NishizumiMiho_mid
+                small = GFX_aniCha_NishizumiMiho_min
             }
         }
 
@@ -62,8 +62,8 @@ characters = {
         name = "aniCHa_ShimadaArisu_name"
         portraits = {
             army = {   
-                large = GFX_aniCHa_ShimadaArisu 
-                small = GFX_aniCHa_ShimadaArisu_small
+                large = GFX_aniCHa_ShimadaArisu_mid
+                small = GFX_aniCHa_ShimadaArisu_min
             }
         }
 
@@ -93,16 +93,42 @@ characters = {
         name = "aniCha_Hachiroku_name"
         portraits = {
             civilian = {    
-                large = GFX_aniCha_Hachiroku
-                small = GFX_aniCha_Hachiroku_small
+                large = GFX_aniCha_Hachiroku_mid
+                small = GFX_aniCha_Hachiroku_min
             }
         }
         advisor = {
             slot = political_advisor
             idea_token = aniCha_Hachiroku_idea
-            cost = 50
+            cost = 75
             traits = {
                 the_empire_railway_company
+                }
+            on_add = {
+                owner = {
+                }
+            }
+            visible = {
+                is_ai = no
+                has_country_flag = aniCha_leader_unlocked
+            }
+        }
+    }
+    #维亚切斯拉夫·巴兰尼科夫,bvvd
+    aniCha_Vyacheslav_Bulannikov = {
+        name = "aniCha_Vyacheslav_Bulannikov_name"
+        portraits = {
+            civilian = {    
+                large = GFX_aniCha_Vyacheslav_Bulannikov_mid
+                small = GFX_aniCha_Vyacheslav_Bulannikov_min
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = aniCha_Vyacheslav_Bulannikov_idea
+            cost = 150
+            traits = {
+                balance_tsar
                 }
             on_add = {
                 owner = {
