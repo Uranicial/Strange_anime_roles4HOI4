@@ -1,0 +1,17 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_trait_grey_wind"
+        texturefile = "gfx/interface/traits/grey_wind.png"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_trait_god_of_military"
+        texturefile = "gfx/interface/traits/god_of_military.png"
+        noOfFrames = 1
+    }
+    spriteType = {
+        name = "GFX_trait_god_of_war"
+        texturefile = "gfx/interface/traits/god_of_war.png"
+        noOfFrames = 1
+    }
+}

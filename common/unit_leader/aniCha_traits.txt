@@ -1,0 +1,69 @@
+leader_traits = {
+    ######################################
+    
+    ######################################
+    #灰蛊风暴
+    grey_wind = {
+        type = land 
+		trait_type = personality_trait
+
+        non_shared_modifier = {
+            
+        }
+        modifier = {
+            planning_speed = 0.05
+            experience_gain_factor = 0.10
+            supply_consumption_factor = -0.10
+            army_morale = 0.10
+        }
+        attack_skill = 1
+        planning_skill = 1
+
+        new_commander_weight = {
+            factor = 0  
+        }
+    }
+    #军神
+    god_of_military = {
+        type = land 
+        trait_type = personality_trait
+
+        non_shared_modifier = {
+            
+        }
+        modifier = {
+            army_morale = 0.20
+        }
+        defense_skill = 1
+        planning_skill = 1
+        
+
+        new_commander_weight = {
+            factor = 0  
+        }
+    }
+    #战神
+    god_of_war = {
+        type = land 
+        trait_type = personality_trait
+
+        non_shared_modifier = {
+           
+        }
+        modifier = {
+            army_morale = 0.15
+        }
+        attack_skill = 1
+        planning_skill = 1
+        
+
+        new_commander_weight = {
+            factor = 0  
+        }
+    }
+    ######################################
+    
+    ######################################
+
+}
+

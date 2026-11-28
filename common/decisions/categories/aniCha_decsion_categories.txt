@@ -1,0 +1,13 @@
+##杂七杂八的二次元将领包
+aniCha_decision_category = {
+	id = aniCha_decision_category
+	icon = category_SOV_merge_designers
+	picture = GFX_decision_category_generic_political
+	allowed = {
+		
+	}
+	visible = {
+		
+	}
+	priority = 5
+}

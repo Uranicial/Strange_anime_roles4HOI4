@@ -1,0 +1,98 @@
+characters = {
+    ######################################
+    
+    ######################################
+    #小灰
+    aniCha_grey = {
+        name = "aniCha_grey_name"
+        portraits = {
+            army = {   
+                large = GFX_aniCha_grey
+                small = GFX_aniCha_grey_small
+            }
+            civilian = {    
+                large = GFX_aniCha_grey
+                small = GFX_aniCha_grey_small
+            }
+        }
+
+        field_marshal = { 
+            traits = { grey_wind expert_delegator } 
+            skill = 5
+            attack_skill = 6
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 5
+            visible = {
+                is_ai = no
+                has_country_flag = aniCha_leader_unlocked
+            }
+        }
+    }
+    #西住美穗
+    aniCha_NishizumiMiho = {
+        name = "aniCha_NishizumiMiho_name"
+        portraits = {
+            army = {   
+                large = GFX_aniCha_NishizumiMiho
+                small = GFX_aniCha_NishizumiMiho_small
+            }
+        }
+
+        corps_commander = { 
+            traits = { god_of_military panzer_leader armor_officer } 
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 3
+            visible = {
+                is_ai = no
+                has_country_flag = aniCha_leader_unlocked
+            }
+        }
+    }
+    #岛田爱里寿
+    aniCHa_ShimadaArisu = {
+        name = "aniCHa_ShimadaArisu_name"
+        portraits = {
+            army = {   
+                large = GFX_aniCHa_ShimadaArisu 
+                small = GFX_aniCHa_ShimadaArisu_small
+            }
+        }
+
+        corps_commander = { 
+            traits = { god_of_war panzer_leader armor_officer } 
+            skill = 4
+            attack_skill = 5
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+            visible = {
+                is_ai = no
+                has_country_flag = aniCha_leader_unlocked
+            }
+        }
+    }
+    ######################################
+    
+    ######################################
+    #八六
+    aniCha_Hachiroku = {
+        name = "aniCha_Hachiroku_name"
+        portraits = {
+            civilian = {    
+                large = "gfx/leaders/aniCha/aniCha_Hachiroku_civilian.png"
+                small = "gfx/interface/ideas/aniCha_Hachiroku_civilian.png"
+            }
+        }
+        advisor = {
+            traits = {  }
+            visible = {
+                is_ai = no
+                has_country_flag = aniCha_leader_unlocked
+            }
+        }
+    }
+}

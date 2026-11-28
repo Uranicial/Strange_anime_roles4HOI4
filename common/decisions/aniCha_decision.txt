@@ -1,0 +1,20 @@
+aniCha_decision_category = {
+	aniCha_decision_category.1{
+		desc = aniCha_decision_category.1.desc
+		icon = category_SOV_merge_designers
+		fire_only_once = yes
+		allowed = {
+		
+		}
+		visible = {
+			is_ai = no
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			country_event = {id = aniCha_event.1}
+		}
+		priority = 5
+	}
+}

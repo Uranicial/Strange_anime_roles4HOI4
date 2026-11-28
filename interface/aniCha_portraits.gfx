@@ -1,0 +1,42 @@
+spriteTypes = {
+
+    #grey
+    spriteType = {
+        name = "GFX_aniCha_grey"
+        texturefile = "gfx/leaders/aniCha/aniCha_grey_army.png"
+    }
+     spriteType = {
+        name = "GFX_aniCha_grey_small"
+        texturefile = "gfx/interface/ideas/aniCha_grey_small_army.png"
+    }
+
+    #NishizumiMiho
+    spriteType = {
+        name = "GFX_aniCha_NishizumiMiho"
+        texturefile = "gfx/leaders/aniCha/aniCha_NishizumiMiho_army.png"
+    }
+     spriteType = {
+        name = "GFX_aniCha_NishizumiMiho_small"
+        texturefile = "gfx/interface/ideas/aniCha_NishizumiMiho_small_army.png"
+    }
+
+    #ShimadaArisu
+    spriteType = {
+        name = "GFX_aniCHa_ShimadaArisu"
+        texturefile = "gfx/leaders/aniCha/aniCHa_ShimadaArisu_army.png"
+    }
+     spriteType = {
+        name = "GFX_aniCHa_ShimadaArisu_small"
+        texturefile = "gfx/interface/ideas/aniCHa_ShimadaArisu_small_army.png"
+    }
+
+    #八六
+    spriteType = {
+        name = "GFX_aniCha_grey"
+        texturefile = "gfx/leaders/aniCha/aniCha_grey_army.png"
+    }
+     spriteType = {
+        name = "GFX_aniCha_grey_small"
+        texturefile = "gfx/interface/ideas/aniCha_grey_small_army.png"
+    }
+}

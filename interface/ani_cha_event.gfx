@@ -1,0 +1,8 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_aniCha_event_1"
+        texturefile = "gfx/event/ani_event01.png"
+        noOfFrames = 1
+        loadType = "INGAME"
+    }
+}
