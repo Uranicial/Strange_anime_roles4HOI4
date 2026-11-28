@@ -1,6 +1,8 @@
 spriteTypes = {
-
-    #grey
+    ######################################
+    
+    ######################################
+    #小灰-grey
     spriteType = {
         name = "GFX_aniCha_grey"
         texturefile = "gfx/leaders/aniCha/aniCha_grey_army.png"
@@ -10,7 +12,7 @@ spriteTypes = {
         texturefile = "gfx/interface/ideas/aniCha_grey_small_army.png"
     }
 
-    #NishizumiMiho
+    #西住美穗-NishizumiMiho
     spriteType = {
         name = "GFX_aniCha_NishizumiMiho"
         texturefile = "gfx/leaders/aniCha/aniCha_NishizumiMiho_army.png"
@@ -20,7 +22,7 @@ spriteTypes = {
         texturefile = "gfx/interface/ideas/aniCha_NishizumiMiho_small_army.png"
     }
 
-    #ShimadaArisu
+    #岛田爱里寿-ShimadaArisu
     spriteType = {
         name = "GFX_aniCHa_ShimadaArisu"
         texturefile = "gfx/leaders/aniCha/aniCHa_ShimadaArisu_army.png"
@@ -30,13 +32,16 @@ spriteTypes = {
         texturefile = "gfx/interface/ideas/aniCHa_ShimadaArisu_small_army.png"
     }
 
-    #八六
+    ######################################
+    
+    ######################################
+    #八六-Hachiroku
     spriteType = {
-        name = "GFX_aniCha_grey"
-        texturefile = "gfx/leaders/aniCha/aniCha_grey_army.png"
+        name = "GFX_aniCha_Hachiroku"
+        texturefile = "gfx/leaders/aniCha/aniCha_Hachiroku_army.png"
     }
      spriteType = {
-        name = "GFX_aniCha_grey_small"
-        texturefile = "gfx/interface/ideas/aniCha_grey_small_army.png"
+        name = "GFX_aniCha_Hachiroku_small"
+        texturefile = "gfx/interface/ideas/aniCha_Hachiroku_small_army.png"
     }
 }

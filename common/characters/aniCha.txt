@@ -1,6 +1,6 @@
 characters = {
     ######################################
-    
+
     ######################################
     #小灰
     aniCha_grey = {
@@ -10,14 +10,14 @@ characters = {
                 large = GFX_aniCha_grey
                 small = GFX_aniCha_grey_small
             }
-            civilian = {    
-                large = GFX_aniCha_grey
-                small = GFX_aniCha_grey_small
-            }
         }
 
         field_marshal = { 
-            traits = { grey_wind expert_delegator } 
+            traits = { 
+                grey_wind 
+                expert_delegator
+                } 
+
             skill = 5
             attack_skill = 6
             defense_skill = 4
@@ -40,7 +40,12 @@ characters = {
         }
 
         corps_commander = { 
-            traits = { god_of_military panzer_leader armor_officer } 
+            traits = {
+                god_of_military
+                panzer_leader
+                armor_officer
+                } 
+
             skill = 4
             attack_skill = 4
             defense_skill = 4
@@ -63,7 +68,12 @@ characters = {
         }
 
         corps_commander = { 
-            traits = { god_of_war panzer_leader armor_officer } 
+            traits = { 
+                god_of_war
+                panzer_leader
+                armor_officer
+                }
+
             skill = 4
             attack_skill = 5
             defense_skill = 4
@@ -83,12 +93,21 @@ characters = {
         name = "aniCha_Hachiroku_name"
         portraits = {
             civilian = {    
-                large = "gfx/leaders/aniCha/aniCha_Hachiroku_civilian.png"
-                small = "gfx/interface/ideas/aniCha_Hachiroku_civilian.png"
+                large = GFX_aniCha_Hachiroku
+                small = GFX_aniCha_Hachiroku_small
             }
         }
         advisor = {
-            traits = {  }
+            slot = political_advisor
+            idea_token = aniCha_Hachiroku_idea
+            cost = 50
+            traits = {
+                the_empire_railway_company
+                }
+            on_add = {
+                owner = {
+                }
+            }
             visible = {
                 is_ai = no
                 has_country_flag = aniCha_leader_unlocked

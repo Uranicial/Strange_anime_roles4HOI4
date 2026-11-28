@@ -6,7 +6,7 @@ aniCha_decision_category.1:0 "睡一觉"
 aniCha_decision_category.1.desc:0 "做个好梦~"
 #事件文本
 aniCha_event.1.t:0 "奇怪的梦"
-aniCha_event.1.desc:0 "你做了一个奇怪的梦，梦见虚境中的奇怪存在向你低语。祂说他们需要一个新的老板，而你似乎是个不错的选择。你只需要签个字就行了。"
+aniCha_event.1.desc:0 "你做了一个奇怪的梦，梦见虚境中的奇怪存在向你低语。祂说他们需要一个新的老板，你似乎是个不错的选择。你只需要签个字就行了。"
 aniCha_event.1.a:0 "签名"
 aniCha_event.1.b:0 "但代价是什么呢？"
 #将领文本
@@ -23,3 +23,9 @@ god_of_military:0 "军神"
 god_of_military_desc:0 "将队伍配置到对的地方让其自由发挥正是美穗的强项，美穗的行为诠释了史实德军的「基层领导精神」鼓励基层士官兵都能有独立思考的弹性与能力。"
 god_of_war:0 "战神"
 god_of_war_desc:0 "岛田流重视策略，预测对方的行动，诱导至有利位置再歼灭，又被称为「变化自如的忍者战法」。"
+#顾问文本
+aniCha_Hachiroku_name:0 "八六"
+aniCha_Hachiroku_desc:0 "公元1914年3月8日——在8620型首车竣工前一个月左右，我出厂了"
+#顾问特质文本
+the_empire_railway_company:0 "帝国铁路公司"
+the_empire_railway_company_desc:0 "帝国铁路公司，负责建设和维护帝国的铁路网络。"

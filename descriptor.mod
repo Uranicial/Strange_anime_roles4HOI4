@@ -1,8 +1,8 @@
-version="0.0.2a"
+version="0.1.0"
 tags={
 	"Events"
 }
 name="杂七杂八の二次元角色包"
 picture="thumbnail.png"
-supported_version="1.16.10"
+supported_version="1.20.1.0"
 remote_file_id="3580879871"
