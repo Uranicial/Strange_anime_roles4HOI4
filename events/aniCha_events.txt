@@ -18,6 +18,7 @@ country_event = {
 		recruit_character = aniCha_NishizumiMiho
 		recruit_character = aniCHa_ShimadaArisu
 		recruit_character = aniCha_Hachiroku
+		recruit_character = aniCha_Vyacheslav_Bulannikov
 	}
 	option = { 
 		name = aniCha_event.1.b
