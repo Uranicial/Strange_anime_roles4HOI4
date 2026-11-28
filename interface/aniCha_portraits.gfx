@@ -41,16 +41,17 @@ spriteTypes = {
         texturefile = "gfx/leaders/aniCha/aniCha_Hachiroku_mid.png"
     }
      spriteType = {
-        name = "GFX_aniCha_Hachiroku_small_min"
+        name = "GFX_aniCha_Hachiroku_min"
         texturefile = "gfx/interface/ideas/aniCha_Hachiroku_min.png"
     }
-    #bvvd-Vyacheslav_Bulannikov
+
+    #BVVD-Vyacheslav_Bulannikov
     spriteType = {
         name = "GFX_aniCha_Vyacheslav_Bulannikov_mid"
         texturefile = "gfx/leaders/aniCha/aniCha_Vyacheslav_Bulannikov_mid.png"
     }
      spriteType = {
         name = "GFX_aniCha_Vyacheslav_Bulannikov_min"
-        texturefile = "gfx/interface/ideas/GFX_aniCha_Vyacheslav_Bulannikov_min.png"
+        texturefile = "gfx/interface/ideas/aniCha_Vyacheslav_Bulannikov_min.png"
     }
 }

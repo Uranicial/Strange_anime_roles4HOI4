@@ -9,6 +9,10 @@ aniCha_event.1.t:0 "奇怪的梦"
 aniCha_event.1.desc:0 "你做了一个奇怪的梦，梦见虚境中的奇怪存在向你低语。祂说他们需要一个新的老板，你似乎是个不错的选择。你只需要签个字就行了。"
 aniCha_event.1.a:0 "签名"
 aniCha_event.1.b:0 "但代价是什么呢？"
+#新闻文本
+aniCha_event.301.t:0 "三名高级将领阵亡！"
+aniCha_event.301.desc:0 "据前方报道，维亚切斯拉夫·巴兰尼科夫少将、安东尤丁采夫上校和尼基塔布亚诺夫少校在与敌军的英勇作战中不幸阵亡！目前，三名将领的遗体尚未找到，但他们的英勇事迹将永远铭刻在历史的长河中。——XX早报"
+aniCha_event.301.a:0 "他们怎么又双叒叕阵亡了"
 #将领文本
 aniCha_grey_name:0 "小灰"
 aniCha_grey_desc:0 "小灰可爱捏~"
@@ -26,8 +30,8 @@ god_of_war_desc:0 "岛田流重视策略，预测对方的行动，诱导至有�
 #顾问文本
 aniCha_Hachiroku_name:0 "八六"
 aniCha_Hachiroku_desc:0 "公元1914年3月8日——在8620型首车竣工前一个月左右，我出厂了"
-aniiCha_Vyacheslav_Bulannikov_name:0 "维亚切斯拉夫·巴兰尼科夫"
-aniiCha_Vyacheslav_Bulannikov_desc:0 "没人觉得bvvd很萌吗？"
+aniCha_Vyacheslav_Bulannikov_name:0 "维亚切斯拉夫·巴兰尼科夫"
+aniCha_Vyacheslav_Bulannikov_desc:0 "没人觉得bvvd很萌吗？"
 #顾问特质文本
 the_empire_railway_company:0 "帝国铁路公司"
 the_empire_railway_company_desc:0 "帝国铁路公司，负责建设和维护帝国的铁路网络。"
