@@ -1,7 +1,13 @@
 spriteTypes = {
     spriteType = {
         name = "GFX_aniCha_event_1"
-        texturefile = "gfx/event/ani_event01.png"
+        texturefile = "gfx/events/aniCha_report_event01.png"
+        noOfFrames = 1
+        loadType = "INGAME"
+    }
+    spriteType = {
+        name = "GFX_aniCha_news_event_fakenews"
+        texturefile = "gfx/events/aniCha_news_event_fakenews.png"
         noOfFrames = 1
         loadType = "INGAME"
     }

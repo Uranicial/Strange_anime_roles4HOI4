@@ -1,7 +1,7 @@
 add_namespace=aniCha_event
 country_event = {
 	id = aniCha_event.1
-	picture = GFX_ani_event01
+	picture = GFX_aniCha_event_1
     title = aniCha_event.1.t
     desc = aniCha_event.1.desc
 	
@@ -22,6 +22,31 @@ country_event = {
 	}
 	option = { 
 		name = aniCha_event.1.b
-
 	}  
+}
+###################################
+
+###################################
+news_event = {
+	id = aniCha_event.301
+	picture = GFX_aniCha_news_event_fakenews
+	title = aniCha_event.301.t
+	desc = aniCha_event.301.desc
+	
+	is_triggered_only = yes
+	fire_only_once = no
+	major = no
+
+	trigger = {
+		is_ai = no
+		has_war = yes
+		has_country_flag = aniCha_leader_unlocked
+		has_character = aniCha_Vyacheslav_Bulannikov
+	}
+	immediate = {  
+		
+	}
+	option = { 
+		name = aniCha_event.301.a
+	}
 }
