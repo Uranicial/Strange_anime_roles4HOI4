@@ -8,11 +8,10 @@ on_actions = {
                     has_character = aniCha_Vyacheslav_Bulannikov
                 }
                 news_event = {
-                    id = aniCha_event.fakeNewspaper
+                    id = aniCha_event.301
                     days = 7
                 }
             }
         }   
     }
-    
 }
