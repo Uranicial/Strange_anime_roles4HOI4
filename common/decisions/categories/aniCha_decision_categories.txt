@@ -4,10 +4,11 @@ aniCha_decision_category = {
 	icon = category_SOV_merge_designers
 	picture = GFX_decision_category_generic_political
 	allowed = {
-		
+		always = yes
 	}
 	visible = {
-		
+		is_ai = no
 	}
 	priority = 5
 }
+i

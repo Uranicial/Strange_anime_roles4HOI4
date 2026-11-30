@@ -58,12 +58,12 @@ characters = {
         }
     }
     #岛田爱里寿
-    aniCHa_ShimadaArisu = {
-        name = "aniCHa_ShimadaArisu_name"
+    aniCha_ShimadaArisu = {
+        name = "aniCha_ShimadaArisu_name"
         portraits = {
             army = {   
-                large = GFX_aniCHa_ShimadaArisu_mid
-                small = GFX_aniCHa_ShimadaArisu_min
+                large = GFX_aniCha_ShimadaArisu_mid
+                small = GFX_aniCha_ShimadaArisu_min
             }
         }
 
@@ -129,6 +129,32 @@ characters = {
             cost = 150
             traits = {
                 balance_tsar
+                }
+            on_add = {
+                owner = {
+                }
+            }
+            visible = {
+                is_ai = no
+                has_country_flag = aniCha_leader_unlocked
+            }
+        }
+    }
+    #福贺久留美-6
+    aniCha_FukugaKurumi = {
+        name = "aniCha_FukugaKurumi_name"
+        portraits = {
+            civilian = {    
+                large = GFX_aniCha_FukugaKurumi_mid
+                small = GFX_aniCha_FukugaKurumi_min
+            }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = aniCha_FukugaKurumi_idea
+            cost = 150
+            traits = {
+                50x_leverage
                 }
             on_add = {
                 owner = {

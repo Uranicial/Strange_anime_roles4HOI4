@@ -14,11 +14,6 @@ country_event = {
     option = { 
         name = aniCha_event.1.a
 		set_country_flag = aniCha_leader_unlocked
-		recruit_character = aniCha_grey
-		recruit_character = aniCha_NishizumiMiho
-		recruit_character = aniCHa_ShimadaArisu
-		recruit_character = aniCha_Hachiroku
-		recruit_character = aniCha_Vyacheslav_Bulannikov
 	}
 	option = { 
 		name = aniCha_event.1.b
