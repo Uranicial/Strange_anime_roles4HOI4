@@ -4,7 +4,7 @@ aniCha_decision_category = {
 		icon = category_SOV_merge_designers
 		fire_only_once = yes
 		allowed = {
-		
+			is_ai = no
 		}
 		visible = {
 			is_ai = no
@@ -17,4 +17,161 @@ aniCha_decision_category = {
 		}
 		priority = 5
 	}
+
+	aniCha_unlock_roles.1{
+		desc = aniCha_unlock_roles.1.desc
+		icon = category_SOV_merge_designers
+		cost = 0
+		fire_only_once = yes
+		allowed = {
+			is_ai = no
+		}
+		available = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+		}
+		visible = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+			NOT = { has_character = aniCha_grey }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			recruit_character = aniCha_grey
+		}
+		priority = 5
+	}
+
+	aniCha_unlock_roles.2{
+		desc = aniCha_unlock_roles.2.desc
+		icon = category_SOV_merge_designers
+		cost = 0
+		fire_only_once = yes
+		allowed = {
+			is_ai = no
+		}
+		available = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+		}
+		visible = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+			NOT = { has_character = aniCha_NishizumiMiho }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			recruit_character = aniCha_NishizumiMiho
+		}
+		priority = 5
+	}
+
+	aniCha_unlock_roles.3{
+		desc = aniCha_unlock_roles.3.desc
+		icon = category_SOV_merge_designers
+		cost = 0
+		fire_only_once = yes
+		allowed = {
+			is_ai = no
+		}
+		available = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+		}
+		visible = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+			NOT = { has_character = aniCha_ShimadaArisu }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			recruit_character = aniCha_ShimadaArisu
+		}
+		priority = 5
+	}
+
+	aniCha_unlock_roles.4{
+		desc = aniCha_unlock_roles.4.desc
+		icon = category_SOV_merge_designers
+		cost = 0
+		fire_only_once = yes
+		allowed = {
+			is_ai = no
+		}
+		available = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+		}
+		visible = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+			NOT = { has_character = aniCha_Hachiroku }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			recruit_character = aniCha_Hachiroku
+		}
+		priority = 5
+	}
+
+	aniCha_unlock_roles.5{
+		desc = aniCha_unlock_roles.5.desc
+		icon = category_SOV_merge_designers
+		cost = 0
+		fire_only_once = yes
+		allowed = {
+			is_ai = no
+		}
+		available = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+		}
+		visible = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+			NOT = { has_character = aniCha_Vyacheslav_Bulannikov }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			recruit_character = aniCha_Vyacheslav_Bulannikov
+		}
+		priority = 5
+	}
+
+	aniCha_unlock_roles.6{
+		desc = aniCha_unlock_roles.6.desc
+		icon = category_SOV_merge_designers
+		cost = 0
+		fire_only_once = yes
+		allowed = {
+			is_ai = no
+		}
+		available = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+		}
+		visible = {
+			is_ai = no
+			has_country_flag = aniCha_leader_unlocked
+			NOT = { has_character = aniCha_FukugaKurumi }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			recruit_character = aniCha_FukugaKurumi
+		}
+		priority = 5
+	}
 }
+

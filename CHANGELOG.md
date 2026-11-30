@@ -21,7 +21,7 @@ feat(country_leader): add Hachiroku with traits & fix picture
 feat(country_leader): add Vyacheslav_Bulannikov with traits
 
 * add advisor `aniiCha_Vyacheslav_Bulannikov`
-* add traits `balance_tsar`
+* add trait `balance_tsar`
 
 ### 2026.11.28 0.2.1
 
@@ -33,3 +33,16 @@ feat(events): add aniCha_event.301 about bvvd
 
 * fix `GFX_aniCha_event_1`
 * add `aniCha_event.301`
+
+### 2026.11.29 0.3.1
+
+fix: fix some bug
+
+### 2026.11.30 0.4.0
+
+feat(conutry): add FukugaKurumi & remake decision
+
+* add advisor `aniCha_FukugaKurumi`
+* add trait `50x_leverage`
+* unlock decision change
+* rename some files

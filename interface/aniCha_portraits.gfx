@@ -24,12 +24,12 @@ spriteTypes = {
 
     #岛田爱里寿-ShimadaArisu
     spriteType = {
-        name = "GFX_aniCHa_ShimadaArisu_mid"
-        texturefile = "gfx/leaders/aniCha/aniCHa_ShimadaArisu_mid.png"
+        name = "GFX_aniCha_ShimadaArisu_mid"
+        texturefile = "gfx/leaders/aniCha/aniCha_ShimadaArisu_mid.png"
     }
      spriteType = {
-        name = "GFX_aniCHa_ShimadaArisu_min"
-        texturefile = "gfx/interface/ideas/aniCHa_ShimadaArisu_min.png"
+        name = "GFX_aniCha_ShimadaArisu_min"
+        texturefile = "gfx/interface/ideas/aniCha_ShimadaArisu_min.png"
     }
 
     ######################################
@@ -53,5 +53,15 @@ spriteTypes = {
      spriteType = {
         name = "GFX_aniCha_Vyacheslav_Bulannikov_min"
         texturefile = "gfx/interface/ideas/aniCha_Vyacheslav_Bulannikov_min.png"
+    }
+
+    #福贺久留美-FukugaKurumi
+    spriteType = {
+        name = "GFX_aniCha_FukugaKurumi_mid"
+        texturefile = "gfx/leaders/aniCha/aniCha_FukugaKurumi_mid.png"
+    }
+     spriteType = {
+        name = "GFX_aniCha_FukugaKurumi_min"
+        texturefile = "gfx/interface/ideas/aniCha_FukugaKurumi_min.png"
     }
 }
